@@ -1,0 +1,36 @@
+body {
+        background-color: cornflowerblue;
+        color: black;
+        /*
+        background-image: url('https://www.cabq.gov/city-photos/CityImage_0010_iStock_000019226253Medium.jpg');
+        display: no-repeat;
+        background-size: contain;
+        */
+    }
+table, th, td, .test {
+    margin: auto;
+    width:auto;
+    border: 1px solid black;
+    text-align: center; 
+    background-color: rgba(81, 194, 28, 0.8);
+    border-radius: 10px;
+}
+h1, h3 {
+    text-align: center;
+    background-color: rgba(69, 201, 115, 0.8);
+    padding: 10px;
+    border-radius: 5px;
+}
+.card{
+    background-color: rgba(99, 217, 235, 0.8);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+p{
+    text-align: center;
+    background-color: rgba(70, 176, 230, 0.8);
+    padding: 10px;
+    border-radius: 5px;
+}
