@@ -4,33 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My First Web Page</title>
-    <style>
-        body {
-            background-color: cornflowerblue;
-            color: black;
-            background-image: url('https://www.cabq.gov/city-photos/CityImage_0010_iStock_000019226253Medium.jpg');
-            background-repeat: no-repeat;
-            background-size: cover;
-        }
-        table, th, td, .test {
-            margin: auto;
-            width:auto;
-            border: 1px solid black;
-            text-align: center; 
-            background-color: rgba(81, 194, 28, 0.8);
-            border-radius: 10px;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
+
+<header>
+    <img src="https://www.cabq.gov/city-photos/CityImage_0010_iStock_000019226253Medium.jpg" alt="Albuquerque Skyline" style="width: 100%; height: 300px;">
+</header>
 <body>
+    <figure>
+        <figcaption>Listen to the Dungeon Master:</figcaption>
+        <audio controls src="./Website.m4a"></audio>
+    </figure>
+
+    <div class="card">
+    
     <h1 style="color: orange; text-align: center; background-color: rgba(70, 176, 230, 0.8)">Hello, World!</h1>
-    <p style="text-align: center; background-color: rgba(70, 176, 230, 0.8);">
+    <p>
         Hello! My name is <input type="text" placeholder="Jacob" id="name">. This is my fourth week of school. <br>
         I live in <input type="text" placeholder="Albuquerque" id="city">, <input type="text" placeholder="New Mexico" id="state">.<br>
         I am currently taking a web development course through <input type="text" placeholder="UNM" id="university">.<br>
         I am excited to learn more about web development and improve my skills in this field.
     </p>
-    <h1 style="text-align: center; background-color: rgba(39, 233, 217, 0.8);">Places I Have Visited</h1>
+    </div>
+    <hr>
+    <div class="card">
+    <h1>Places I Have Visited</h1>
     <ul style="margin: auto; width: auto; text-align: center; background-color: rgba(39, 233, 217, 0.8);">
         <li>New York City, New York</li>
         <li>Los Angeles, California</li>
@@ -40,6 +38,9 @@
         <li>Berlin, Germany</li>
         <li>Boise, Idaho</li>
     </ul>
+    </div>
+    <hr>
+    <div class="card">
     <table>
         <caption class="test">Foods I Felt Like Judging</caption>
         <tr>
@@ -69,14 +70,19 @@
             <td>0/5</td>
         </tr>
     </table>
-    <h3 style="text-align: center; background-color: rgba(24, 163, 147, 0.8);">A Website I Enjoy Using</h3>
-    <p style="text-align:center; background-color: rgba(24, 163, 147, 0.8);">
+    </div>
+    <hr>
+    <div class="card">
+    <h3>A Website I Enjoy Using</h3>
+    <p>
         <b>One website I enjoy using is </b>
     <a href="https://www.w3schools.com/" target="_blank";>W3Schools</a>
     </p>
-    <br>
-    <h3 style="text-align: center; background-color: rgba(226, 72, 52, 0.8);">Random Facts in a Dropdown</h3>
-    <p style="text-align: center; background-color: rgba(226, 72, 52, 0.8);">Select a fact to learn more:
+    </div>
+    <hr>
+    <div class="card">
+    <h3>Random Facts in a Dropdown</h3>
+    <p>Select a fact to learn more:
     <select style="margin: auto; width: auto; text-align: center; background-color: rgba(226, 185, 52, 0.8);">
         <option value="fact1">The Eiffel Tower can be 15 cm taller during the summer.</option>
         <option value="fact2">Bananas are berries, but strawberries aren't.</option>
@@ -86,4 +92,5 @@
         <option value="fact6">An Immortal Jellyfish can live forever.</option>
     </select>
     </p>
+    </div>
 </body>
